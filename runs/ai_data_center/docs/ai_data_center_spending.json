@@ -1,0 +1,502 @@
+{
+  "topic": "AI Data Center Spending Breakdown",
+  "topic_slug": "ai_data_center_spending",
+  "created_at": "2026-06-30",
+  "currency": "USD",
+  "source_file": "docs/high_quality.md",
+  "source_quality": "high",
+  "scope_note": "This file organizes the spending breakdown described in docs/high_quality.md. It separates the macro investment-archetype view from the per-facility CapEx view because the percentages use different denominators.",
+  "views": {
+    "macro_investment_allocation_through_2030": {
+      "description": "High-level allocation of roughly $5.2T of AI-specific infrastructure investment projected through around 2030.",
+      "total_investment_usd": 5200000000000,
+      "denominator": "AI-specific infrastructure investment projected through around 2030",
+      "segments": [
+        {
+          "segment_id": "technology_developers_designers",
+          "name": "Technology developers/designers",
+          "share_pct": 60,
+          "amount_usd": 3100000000000,
+          "description": "Chips, GPUs/accelerators, servers, memory, storage, and related computing hardware.",
+          "included_items": [
+            "GPUs and accelerators",
+            "Custom ASICs",
+            "Servers",
+            "High-bandwidth memory",
+            "DRAM",
+            "Storage",
+            "Networking hardware",
+            "Supporting compute components"
+          ],
+          "spending_dynamics": [
+            "Largest macro bucket.",
+            "Dominated by NVIDIA GPUs, accelerator systems, memory, and hyperscaler custom silicon.",
+            "In AI-optimized facilities, IT equipment often represents 50-65%+ of total CapEx."
+          ]
+        },
+        {
+          "segment_id": "energizers_power_cooling",
+          "name": "Energizers",
+          "share_pct": 25,
+          "amount_usd": 1300000000000,
+          "description": "Power generation/transmission, electrical equipment, cooling systems, and related energy infrastructure.",
+          "included_items": [
+            "Power generation",
+            "Transmission upgrades",
+            "Grid interconnection",
+            "Substations",
+            "Transformers",
+            "Switchgear",
+            "UPS",
+            "PDUs",
+            "Cooling systems",
+            "Liquid cooling infrastructure"
+          ],
+          "spending_dynamics": [
+            "Fastest-expanding constraint bucket due to grid, transformer, and high-density cooling bottlenecks.",
+            "Electrical and power infrastructure can be the largest portion of non-IT facility cost.",
+            "Cooling is rising in importance as racks move toward 40-130+ kW and higher."
+          ]
+        },
+        {
+          "segment_id": "builders_facility_site",
+          "name": "Builders",
+          "share_pct": 15,
+          "amount_usd": 800000000000,
+          "description": "Land acquisition, site development, civil/structural construction, and materials for the data center shell/facility.",
+          "included_items": [
+            "Land",
+            "Permitting",
+            "Site development",
+            "Civil construction",
+            "Structural construction",
+            "Building shell",
+            "Construction materials"
+          ],
+          "spending_dynamics": [
+            "Important enabling layer, but smaller than compute and energy-related buckets in the AI era.",
+            "Site selection is increasingly driven by power availability, water access, and interconnection timelines."
+          ]
+        }
+      ]
+    },
+    "representative_100mw_ai_facility_capex": {
+      "description": "Per-facility view for a typical 100 MW+ hyperscale AI data center.",
+      "denominator": "Total CapEx for a representative large AI facility",
+      "total_capex_usd_range": {
+        "low": 3400000000,
+        "high": 5500000000,
+        "qualifier": "or higher"
+      },
+      "cost_per_mw_usd_range": {
+        "low": 20000000,
+        "high": 30000000,
+        "qualifier": "AI-optimized sites often exceed this range"
+      },
+      "major_buckets": [
+        {
+          "bucket_id": "it_compute_equipment",
+          "name": "IT / Compute Equipment",
+          "capex_usd_range": {
+            "low": 2500000000,
+            "high": 4000000000,
+            "qualifier": "or higher"
+          },
+          "share_of_total_capex_pct_range": {
+            "low": 50,
+            "high": 65,
+            "qualifier": "or higher"
+          },
+          "included_items": [
+            "GPUs",
+            "Accelerators",
+            "Servers",
+            "Networking",
+            "Storage",
+            "Memory"
+          ],
+          "notes": [
+            "Often the dominant line item.",
+            "A 100 MW facility might contain roughly 50,000-100,000+ GPUs.",
+            "GPU unit cost range cited in the source file is roughly $25,000-$40,000."
+          ]
+        },
+        {
+          "bucket_id": "facility_warm_shell_power_cooling",
+          "name": "Facility / Warm Shell + Power & Cooling Infrastructure",
+          "capex_usd_range": {
+            "low": 900000000,
+            "high": 1500000000,
+            "qualifier": "or higher for AI-optimized facilities with advanced liquid cooling"
+          },
+          "included_items": [
+            "Building shell",
+            "Power infrastructure",
+            "Electrical infrastructure",
+            "Cooling infrastructure",
+            "Mechanical systems",
+            "Site infrastructure"
+          ],
+          "notes": [
+            "This bucket is the main non-IT facility spend.",
+            "Power/electrical infrastructure is often 40-45% of non-IT cost.",
+            "Cooling is becoming a larger CapEx driver as liquid cooling adoption rises."
+          ]
+        }
+      ],
+      "sub_bucket_denominator_notes": [
+        "Power/electrical percentages in the source are mostly expressed as a share of facility or non-IT warm-shell cost, not always total project CapEx.",
+        "Cooling percentages are also often facility-cost or OpEx-linked metrics, so they should not be added directly to IT's total-CapEx share without denominator normalization."
+      ]
+    }
+  },
+  "capex_taxonomy": {
+    "root": {
+      "bucket_id": "ai_data_center_spending",
+      "name": "AI Data Center Spending",
+      "description": "Spending required to build and operate high-density AI data center infrastructure, with focus on CapEx breakdown before detailed company- or market-size data."
+    },
+    "segments": [
+      {
+        "bucket_id": "compute_it_equipment_silicon",
+        "name": "Compute / IT Equipment / Silicon",
+        "parent_bucket_id": "ai_data_center_spending",
+        "share_of_total_capex_pct_range": {
+          "low": 50,
+          "high": 65,
+          "qualifier": "or higher in AI facilities"
+        },
+        "relative_importance": "largest_bucket",
+        "description": "Core AI compute hardware and associated IT systems.",
+        "included_items": [
+          "GPUs and accelerators",
+          "Servers",
+          "Racks",
+          "Systems integration",
+          "HBM",
+          "DRAM",
+          "Storage",
+          "Networking cards",
+          "DPUs",
+          "Custom ASICs"
+        ],
+        "children": [
+          {
+            "bucket_id": "gpus_accelerators",
+            "name": "GPUs / Accelerators",
+            "parent_bucket_id": "compute_it_equipment_silicon",
+            "share_of_parent_pct_range": {
+              "low": 60,
+              "high": 80,
+              "qualifier": "or higher"
+            },
+            "description": "Dominant compute sub-bucket, including NVIDIA H100/B200/GB200-class accelerator clusters and comparable AI accelerators."
+          },
+          {
+            "bucket_id": "servers_racks_systems_integration",
+            "name": "Servers / Racks / Systems Integration",
+            "parent_bucket_id": "compute_it_equipment_silicon",
+            "description": "Chassis, motherboards, CPU/GPU integration, rack systems, and OEM/ODM integration work."
+          },
+          {
+            "bucket_id": "memory_hbm_dram",
+            "name": "Memory",
+            "parent_bucket_id": "compute_it_equipment_silicon",
+            "description": "High-bandwidth memory and DRAM required by AI accelerator systems."
+          },
+          {
+            "bucket_id": "storage_ssd_nvme",
+            "name": "Storage",
+            "parent_bucket_id": "compute_it_equipment_silicon",
+            "description": "High-capacity and high-speed SSD/NVMe storage arrays."
+          },
+          {
+            "bucket_id": "networking_interconnects",
+            "name": "Networking & Interconnects",
+            "parent_bucket_id": "compute_it_equipment_silicon",
+            "share_of_parent_pct_range": {
+              "low": 10,
+              "high": 20
+            },
+            "description": "Switches, fabrics, cables, optics, photonics, DPUs, and SmartNICs used to connect accelerator clusters."
+          },
+          {
+            "bucket_id": "custom_asics_tpus",
+            "name": "Custom ASICs / TPUs",
+            "parent_bucket_id": "compute_it_equipment_silicon",
+            "description": "Hyperscaler-designed accelerators and custom AI silicon."
+          }
+        ]
+      },
+      {
+        "bucket_id": "power_electrical_infrastructure",
+        "name": "Power / Electrical Infrastructure",
+        "parent_bucket_id": "ai_data_center_spending",
+        "share_of_facility_non_it_cost_pct_range": {
+          "low": 20,
+          "high": 40,
+          "qualifier": "or higher; electrical systems can be about 40-45% of warm-shell/non-IT cost"
+        },
+        "relative_importance": "fast_growing_bottleneck",
+        "description": "Infrastructure that brings, conditions, distributes, and backs up power for AI workloads.",
+        "included_items": [
+          "High-voltage equipment",
+          "Substations",
+          "Transformers",
+          "Switchgear",
+          "PDUs",
+          "Busways",
+          "Cabling",
+          "UPS systems",
+          "Generators",
+          "Batteries and BESS",
+          "On-site generation",
+          "Grid interconnection"
+        ],
+        "children": [
+          {
+            "bucket_id": "transformers_high_voltage_equipment",
+            "name": "Transformers & High-Voltage Equipment",
+            "parent_bucket_id": "power_electrical_infrastructure",
+            "description": "Power transformers and high-voltage equipment required to step, condition, and deliver utility-scale power for AI data center campuses; a major bottleneck with multi-year lead times.",
+            "included_items": [
+              "Power transformers",
+              "Large power transformers",
+              "Distribution transformers where directly tied to AI data center energization",
+              "High-voltage breakers",
+              "Protection and control equipment",
+              "High-voltage electrical balance-of-plant equipment"
+            ]
+          },
+          {
+            "bucket_id": "switchgear_substations",
+            "name": "Switchgear & Substations",
+            "parent_bucket_id": "power_electrical_infrastructure",
+            "description": "Medium/high-voltage switchgear, substation equipment, protection systems, and substation integration required for AI data center interconnection and campus power distribution.",
+            "included_items": [
+              "Medium-voltage switchgear",
+              "High-voltage switchgear",
+              "Substation equipment",
+              "Protection relays and controls",
+              "Substation automation",
+              "Interconnection switchyards and related gear"
+            ]
+          },
+          {
+            "bucket_id": "power_distribution",
+            "name": "Power Distribution",
+            "parent_bucket_id": "power_electrical_infrastructure",
+            "description": "PDUs, busways, cabling, and related distribution equipment inside the data center."
+          },
+          {
+            "bucket_id": "backup_redundancy",
+            "name": "Backup & Redundancy",
+            "parent_bucket_id": "power_electrical_infrastructure",
+            "description": "UPS systems, diesel or gas generators, batteries, and BESS."
+          },
+          {
+            "bucket_id": "onsite_generation_hybrids",
+            "name": "On-Site Generation / Hybrids",
+            "parent_bucket_id": "power_electrical_infrastructure",
+            "description": "Gas turbines, fuel cells, renewables plus storage, and behind-the-meter solutions used to bypass or reduce grid constraints."
+          },
+          {
+            "bucket_id": "grid_interconnection",
+            "name": "Grid Interconnection",
+            "parent_bucket_id": "power_electrical_infrastructure",
+            "description": "Transmission upgrades, interconnection equipment, and utility-facing infrastructure that can drive years-long delays."
+          }
+        ]
+      },
+      {
+        "bucket_id": "cooling_thermal_management",
+        "name": "Cooling / Thermal Management",
+        "parent_bucket_id": "ai_data_center_spending",
+        "share_of_facility_cost_pct_range": {
+          "low": 15,
+          "high": 25,
+          "qualifier": "or higher as AI rack density rises"
+        },
+        "relative_importance": "rising_capex_and_opex_driver",
+        "description": "Systems and materials used to remove heat from high-density AI racks and reject it at facility level.",
+        "included_items": [
+          "Chillers",
+          "CRAC/CRAH units",
+          "CDUs",
+          "Heat exchangers",
+          "Dry coolers",
+          "Cooling towers",
+          "Direct-to-chip cold plates",
+          "Manifolds",
+          "Rear-door heat exchangers",
+          "Immersion tanks",
+          "Pumps",
+          "Piping",
+          "Coolants",
+          "Quick disconnects",
+          "Thermal interface materials",
+          "Monitoring and controls"
+        ],
+        "children": [
+          {
+            "bucket_id": "facility_level_cooling",
+            "name": "Facility-Level Systems",
+            "parent_bucket_id": "cooling_thermal_management",
+            "description": "Chillers, CRAC/CRAH units, CDUs, heat exchangers, dry coolers, and cooling towers."
+          },
+          {
+            "bucket_id": "rack_server_level_cooling",
+            "name": "Rack/Server-Level Cooling",
+            "parent_bucket_id": "cooling_thermal_management",
+            "description": "Direct-to-chip cold plates, manifolds, rear-door heat exchangers, and immersion cooling tanks."
+          },
+          {
+            "bucket_id": "pumps_piping_fluids",
+            "name": "Pumps, Piping & Fluids",
+            "parent_bucket_id": "cooling_thermal_management",
+            "description": "Water-glycol coolants, dielectric fluids, low-GWP/PFAS-free fluids, quick disconnects, stainless steel components, pumps, and piping."
+          },
+          {
+            "bucket_id": "thermal_materials_controls",
+            "name": "Thermal Materials & Controls",
+            "parent_bucket_id": "cooling_thermal_management",
+            "description": "Thermal interface materials, heat rejection support systems, sensors, monitoring, and controls."
+          }
+        ]
+      },
+      {
+        "bucket_id": "facility_construction_site_development",
+        "name": "Facility / Construction / Site Development",
+        "parent_bucket_id": "ai_data_center_spending",
+        "share_of_total_capex_pct_range": {
+          "low": 10,
+          "high": 20
+        },
+        "description": "Physical site and building work required for AI data center deployment.",
+        "included_items": [
+          "Land acquisition",
+          "Permitting",
+          "Site selection",
+          "Zoning",
+          "Environmental approvals",
+          "Building shell",
+          "Raised floors",
+          "Concrete",
+          "Structural reinforcement",
+          "Plumbing",
+          "Fire suppression",
+          "Physical security",
+          "General HVAC",
+          "Fiber connectivity",
+          "Roads and access",
+          "Auxiliary buildings"
+        ],
+        "children": [
+          {
+            "bucket_id": "land_permitting",
+            "name": "Land Acquisition & Permitting",
+            "parent_bucket_id": "facility_construction_site_development",
+            "description": "Site selection, land acquisition, zoning, environmental approvals, and permitting."
+          },
+          {
+            "bucket_id": "civil_structural",
+            "name": "Civil / Structural",
+            "parent_bucket_id": "facility_construction_site_development",
+            "description": "Building shell, raised floors, concrete, and structural reinforcements for heavy AI racks."
+          },
+          {
+            "bucket_id": "general_mechanical_systems",
+            "name": "Mechanical Systems",
+            "parent_bucket_id": "facility_construction_site_development",
+            "description": "Plumbing, fire suppression, security, and general HVAC beyond dedicated AI cooling."
+          },
+          {
+            "bucket_id": "other_site_infrastructure",
+            "name": "Other Infrastructure",
+            "parent_bucket_id": "facility_construction_site_development",
+            "description": "Fiber connectivity, roads and access, and auxiliary buildings."
+          }
+        ]
+      },
+      {
+        "bucket_id": "software_services_other",
+        "name": "Software, Services & Other",
+        "parent_bucket_id": "ai_data_center_spending",
+        "description": "Smaller CapEx share but meaningful lifecycle and OpEx role.",
+        "included_items": [
+          "Orchestration software",
+          "CUDA ecosystem",
+          "Kubernetes",
+          "Slurm",
+          "DCIM software",
+          "Cybersecurity tools",
+          "Physical security systems",
+          "Design and engineering services",
+          "Installation",
+          "Integration",
+          "Commissioning",
+          "Testing",
+          "Warranties",
+          "Initial spares"
+        ],
+        "children": [
+          {
+            "bucket_id": "orchestration_management",
+            "name": "Orchestration & Management",
+            "parent_bucket_id": "software_services_other",
+            "description": "CUDA ecosystem, Kubernetes, Slurm, and DCIM software."
+          },
+          {
+            "bucket_id": "security_compliance",
+            "name": "Security & Compliance",
+            "parent_bucket_id": "software_services_other",
+            "description": "Cybersecurity tools, physical security, and compliance-related systems."
+          },
+          {
+            "bucket_id": "professional_services",
+            "name": "Professional Services",
+            "parent_bucket_id": "software_services_other",
+            "description": "Design, engineering, installation, integration, and commissioning."
+          },
+          {
+            "bucket_id": "miscellaneous_lifecycle_items",
+            "name": "Miscellaneous",
+            "parent_bucket_id": "software_services_other",
+            "description": "Testing, warranties, and initial spares."
+          }
+        ]
+      }
+    ]
+  },
+  "economic_notes": {
+    "traditional_data_center_cost_per_mw_usd_range": {
+      "low": 8000000,
+      "high": 12000000
+    },
+    "ai_optimized_cost_per_mw_usd_range": {
+      "low": 20000000,
+      "high": 30000000,
+      "qualifier": "or higher"
+    },
+    "rack_density_kw_range": {
+      "low": 40,
+      "high": 130,
+      "qualifier": "or higher"
+    },
+    "opex_notes": [
+      "Power/electricity is the dominant long-term operating cost.",
+      "Cooling follows power as a major operating cost and efficiency driver.",
+      "PUE improvements through liquid cooling are critical for AI facilities."
+    ],
+    "market_context": [
+      "AI-driven data center infrastructure spending is pushing toward $1T annually by around 2030 in some forecasts.",
+      "Compute remains the largest spending category, while power and cooling are the fastest-expanding bottleneck areas."
+    ]
+  },
+  "modeling_guidance": [
+    "Do not add percentages across views unless the denominator is the same.",
+    "Use the macro investment allocation for broad ecosystem sizing and investor-category framing.",
+    "Use the representative facility CapEx view for project-level cost stacks and per-MW economics.",
+    "Treat the taxonomy as a structure-first map; detailed market-size data, company revenue estimates, and validation should be added separately."
+  ]
+}

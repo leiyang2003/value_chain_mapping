@@ -1,0 +1,241 @@
+{
+  "topic": "AI Data Center Spending Research",
+  "topic_slug": "ai_data_center_spending",
+  "created_at": "2026-06-30",
+  "source_taxonomy_file": "docs/ai_data_center_spending.json",
+  "research_root": "docs/research/ai_data_center_spending",
+  "scope_rule": "Research must cover the full taxonomy node definition under the context of AI data center infrastructure only. Broad market data is proxy evidence unless explicitly tied to AI data centers.",
+  "status_values": [
+    "not_started",
+    "draft",
+    "needs_fix",
+    "reviewed"
+  ],
+  "notes": [
+    "All Green and Yellow taxonomy nodes now have reviewed baseline research reports.",
+    "Parent roll-up nodes such as compute_it_equipment_silicon, power_electrical_infrastructure, and cooling_thermal_management should be used for cross-node context and double-count checks; child nodes remain the preferred unit for precise sizing.",
+    "Broad market data remains proxy evidence unless explicitly tied to AI data centers."
+  ],
+  "research_items": [
+    {
+      "bucket_id": "compute_it_equipment_silicon",
+      "node_name": "Compute / IT Equipment / Silicon",
+      "priority": "Green",
+      "research_target": "Compute / IT equipment / silicon roll-up",
+      "research_file": "docs/research/ai_data_center_spending/green/compute_it_equipment_silicon.md",
+      "status": "reviewed",
+      "quality_score": 8.0,
+      "last_updated": "2026-06-30"
+    },
+    {
+      "bucket_id": "gpus_accelerators",
+      "node_name": "GPUs / Accelerators",
+      "priority": "Green",
+      "research_target": "GPUs / Accelerators",
+      "research_file": "docs/research/ai_data_center_spending/green/gpus_accelerators.md",
+      "status": "reviewed",
+      "quality_score": 8.5,
+      "last_updated": "2026-06-30"
+    },
+    {
+      "bucket_id": "servers_racks_systems_integration",
+      "node_name": "Servers / Racks / Systems Integration",
+      "priority": "Yellow",
+      "research_target": "Servers, racks, and systems integration",
+      "research_file": "docs/research/ai_data_center_spending/yellow/servers_racks_systems_integration.md",
+      "status": "reviewed",
+      "quality_score": 7.5,
+      "last_updated": "2026-06-30"
+    },
+    {
+      "bucket_id": "memory_hbm_dram",
+      "node_name": "Memory",
+      "priority": "Green",
+      "research_target": "HBM within AI accelerator memory",
+      "research_file": "docs/research/ai_data_center_spending/green/memory_hbm_dram.md",
+      "status": "reviewed",
+      "quality_score": 8.0,
+      "last_updated": "2026-06-30"
+    },
+    {
+      "bucket_id": "storage_ssd_nvme",
+      "node_name": "Storage",
+      "priority": "Yellow",
+      "research_target": "SSD / NVMe storage for AI data centers",
+      "research_file": "docs/research/ai_data_center_spending/yellow/storage_ssd_nvme.md",
+      "status": "reviewed",
+      "quality_score": 7.0,
+      "last_updated": "2026-06-30"
+    },
+    {
+      "bucket_id": "networking_interconnects",
+      "node_name": "Networking & Interconnects",
+      "priority": "Green",
+      "research_target": "Switches, optics, interconnects, fabrics, DPUs, and SmartNICs",
+      "research_file": "docs/research/ai_data_center_spending/green/networking_interconnects.md",
+      "status": "reviewed",
+      "quality_score": 8.5,
+      "last_updated": "2026-06-30"
+    },
+    {
+      "bucket_id": "custom_asics_tpus",
+      "node_name": "Custom ASICs / TPUs",
+      "priority": "Yellow",
+      "research_target": "Custom ASICs / TPUs",
+      "research_file": "docs/research/ai_data_center_spending/yellow/custom_asics_tpus.md",
+      "status": "reviewed",
+      "quality_score": 7.5,
+      "last_updated": "2026-06-30"
+    },
+    {
+      "bucket_id": "power_electrical_infrastructure",
+      "node_name": "Power / Electrical Infrastructure",
+      "priority": "Green",
+      "research_target": "Power / electrical infrastructure roll-up",
+      "research_file": "docs/research/ai_data_center_spending/green/power_electrical_infrastructure.md",
+      "status": "reviewed",
+      "quality_score": 8.5,
+      "last_updated": "2026-06-30"
+    },
+    {
+      "bucket_id": "transformers_high_voltage_equipment",
+      "node_name": "Transformers & High-Voltage Equipment",
+      "priority": "Green",
+      "research_target": "Transformers / high-voltage equipment",
+      "research_file": "docs/research/ai_data_center_spending/green/transformers_high_voltage_equipment.md",
+      "status": "reviewed",
+      "quality_score": 8.5,
+      "last_updated": "2026-06-30"
+    },
+    {
+      "bucket_id": "switchgear_substations",
+      "node_name": "Switchgear & Substations",
+      "priority": "Green",
+      "research_target": "Switchgear / substations",
+      "research_file": "docs/research/ai_data_center_spending/green/switchgear_substations.md",
+      "status": "reviewed",
+      "quality_score": 8.5,
+      "last_updated": "2026-06-30"
+    },
+    {
+      "bucket_id": "power_distribution",
+      "node_name": "Power Distribution",
+      "priority": "Yellow",
+      "research_target": "PDUs, busways, cabling, and power distribution",
+      "research_file": "docs/research/ai_data_center_spending/yellow/power_distribution.md",
+      "status": "reviewed",
+      "quality_score": 7.5,
+      "last_updated": "2026-06-30"
+    },
+    {
+      "bucket_id": "backup_redundancy",
+      "node_name": "Backup & Redundancy",
+      "priority": "Yellow",
+      "research_target": "UPS, generators, batteries, and BESS",
+      "research_file": "docs/research/ai_data_center_spending/yellow/backup_redundancy.md",
+      "status": "reviewed",
+      "quality_score": 7.5,
+      "last_updated": "2026-06-30"
+    },
+    {
+      "bucket_id": "onsite_generation_hybrids",
+      "node_name": "On-Site Generation / Hybrids",
+      "priority": "Green",
+      "research_target": "On-site generation and behind-the-meter power",
+      "research_file": "docs/research/ai_data_center_spending/green/onsite_generation_hybrids.md",
+      "status": "reviewed",
+      "quality_score": 8.0,
+      "last_updated": "2026-06-30"
+    },
+    {
+      "bucket_id": "grid_interconnection",
+      "node_name": "Grid Interconnection",
+      "priority": "Green",
+      "research_target": "Grid interconnection for AI data center power access",
+      "research_file": "docs/research/ai_data_center_spending/green/grid_interconnection.md",
+      "status": "reviewed",
+      "quality_score": 8.0,
+      "last_updated": "2026-06-30"
+    },
+    {
+      "bucket_id": "cooling_thermal_management",
+      "node_name": "Cooling / Thermal Management",
+      "priority": "Green",
+      "research_target": "Cooling / thermal management roll-up",
+      "research_file": "docs/research/ai_data_center_spending/green/cooling_thermal_management.md",
+      "status": "reviewed",
+      "quality_score": 8.5,
+      "last_updated": "2026-06-30"
+    },
+    {
+      "bucket_id": "facility_level_cooling",
+      "node_name": "Facility-Level Systems",
+      "priority": "Yellow",
+      "research_target": "CDUs and facility liquid-cooling systems",
+      "research_file": "docs/research/ai_data_center_spending/yellow/facility_level_cooling.md",
+      "status": "reviewed",
+      "quality_score": 7.5,
+      "last_updated": "2026-06-30"
+    },
+    {
+      "bucket_id": "rack_server_level_cooling",
+      "node_name": "Rack/Server-Level Cooling",
+      "priority": "Green",
+      "research_target": "Direct-to-chip liquid cooling and rack/server-level AI cooling",
+      "research_file": "docs/research/ai_data_center_spending/green/rack_server_level_cooling.md",
+      "status": "reviewed",
+      "quality_score": 8.5,
+      "last_updated": "2026-06-30"
+    },
+    {
+      "bucket_id": "pumps_piping_fluids",
+      "node_name": "Pumps, Piping & Fluids",
+      "priority": "Green",
+      "research_target": "Pumps, piping, quick disconnects, coolants, and liquid-loop components",
+      "research_file": "docs/research/ai_data_center_spending/green/pumps_piping_fluids.md",
+      "status": "reviewed",
+      "quality_score": 8.0,
+      "last_updated": "2026-06-30"
+    },
+    {
+      "bucket_id": "thermal_materials_controls",
+      "node_name": "Thermal Materials & Controls",
+      "priority": "Yellow",
+      "research_target": "Thermal interface materials, sensors, monitoring, and controls",
+      "research_file": "docs/research/ai_data_center_spending/yellow/thermal_materials_controls.md",
+      "status": "reviewed",
+      "quality_score": 7.0,
+      "last_updated": "2026-06-30"
+    },
+    {
+      "bucket_id": "land_permitting",
+      "node_name": "Land Acquisition & Permitting",
+      "priority": "Yellow",
+      "research_target": "Land acquisition, permitting, and power-ready site selection",
+      "research_file": "docs/research/ai_data_center_spending/yellow/land_permitting.md",
+      "status": "reviewed",
+      "quality_score": 7.5,
+      "last_updated": "2026-06-30"
+    },
+    {
+      "bucket_id": "civil_structural",
+      "node_name": "Civil / Structural",
+      "priority": "Yellow",
+      "research_target": "Civil and structural construction for AI data centers",
+      "research_file": "docs/research/ai_data_center_spending/yellow/civil_structural.md",
+      "status": "reviewed",
+      "quality_score": 7.0,
+      "last_updated": "2026-06-30"
+    },
+    {
+      "bucket_id": "professional_services",
+      "node_name": "Professional Services",
+      "priority": "Yellow",
+      "research_target": "Design, engineering, integration, and commissioning services",
+      "research_file": "docs/research/ai_data_center_spending/yellow/professional_services.md",
+      "status": "reviewed",
+      "quality_score": 7.0,
+      "last_updated": "2026-06-30"
+    }
+  ]
+}

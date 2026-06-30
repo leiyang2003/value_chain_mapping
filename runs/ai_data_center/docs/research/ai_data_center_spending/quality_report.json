@@ -1,0 +1,99 @@
+{
+  "created_at": "2026-06-30",
+  "scope_rule": "Research must cover the full taxonomy node definition under the context of AI data center infrastructure only. Broad market data is proxy evidence unless explicitly tied to AI data centers.",
+  "target_count": 10,
+  "taxonomy_node_count": 10,
+  "passed_count": 10,
+  "results": [
+    {
+      "bucket_id": "gpus_accelerators",
+      "file": "docs/research/ai_data_center_spending/green/gpus_accelerators.md",
+      "exists": true,
+      "status": "reviewed",
+      "quality_score": 8.5,
+      "missing": [],
+      "pass": true
+    },
+    {
+      "bucket_id": "memory_hbm_dram",
+      "file": "docs/research/ai_data_center_spending/green/memory_hbm_dram.md",
+      "exists": true,
+      "status": "reviewed",
+      "quality_score": 8.0,
+      "missing": [],
+      "pass": true
+    },
+    {
+      "bucket_id": "transformers_high_voltage_equipment",
+      "file": "docs/research/ai_data_center_spending/green/transformers_high_voltage_equipment.md",
+      "exists": true,
+      "status": "reviewed",
+      "quality_score": 8.5,
+      "missing": [],
+      "pass": true
+    },
+    {
+      "bucket_id": "switchgear_substations",
+      "file": "docs/research/ai_data_center_spending/green/switchgear_substations.md",
+      "exists": true,
+      "status": "reviewed",
+      "quality_score": 8.5,
+      "missing": [],
+      "pass": true
+    },
+    {
+      "bucket_id": "grid_interconnection",
+      "file": "docs/research/ai_data_center_spending/green/grid_interconnection.md",
+      "exists": true,
+      "status": "reviewed",
+      "quality_score": 8.0,
+      "missing": [],
+      "pass": true
+    },
+    {
+      "bucket_id": "onsite_generation_hybrids",
+      "file": "docs/research/ai_data_center_spending/green/onsite_generation_hybrids.md",
+      "exists": true,
+      "status": "reviewed",
+      "quality_score": 8.0,
+      "missing": [],
+      "pass": true
+    },
+    {
+      "bucket_id": "rack_server_level_cooling",
+      "file": "docs/research/ai_data_center_spending/green/rack_server_level_cooling.md",
+      "exists": true,
+      "status": "reviewed",
+      "quality_score": 8.5,
+      "missing": [],
+      "pass": true
+    },
+    {
+      "bucket_id": "facility_level_cooling",
+      "file": "docs/research/ai_data_center_spending/yellow/facility_level_cooling.md",
+      "exists": true,
+      "status": "reviewed",
+      "quality_score": 7.5,
+      "missing": [],
+      "pass": true
+    },
+    {
+      "bucket_id": "pumps_piping_fluids",
+      "file": "docs/research/ai_data_center_spending/green/pumps_piping_fluids.md",
+      "exists": true,
+      "status": "reviewed",
+      "quality_score": 8.0,
+      "missing": [],
+      "pass": true
+    },
+    {
+      "bucket_id": "networking_interconnects",
+      "file": "docs/research/ai_data_center_spending/green/networking_interconnects.md",
+      "exists": true,
+      "status": "reviewed",
+      "quality_score": 8.5,
+      "missing": [],
+      "pass": true
+    }
+  ]
+}
