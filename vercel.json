@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/runs/ai_data_center/ui_experiment/index.html"
+    }
+  ]
+}

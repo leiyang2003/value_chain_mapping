@@ -83,6 +83,8 @@ python3 -m http.server 8602 --bind 127.0.0.1
 
 Then open `http://127.0.0.1:8602`.
 
+For Vercel, deploy the repository root. `vercel.json` rewrites `/` to the generated static dashboard at `runs/ai_data_center/ui_experiment/index.html`, and the root `index.html` is a fallback redirect.
+
 The previous Streamlit UI has been archived at `_backup/app_streamlit.py`.
 
 ## Outputs
